@@ -278,6 +278,18 @@ main section[id]{scroll-margin-top:84px}
 .timer.done{color:var(--stamp-hi)}
 .tbtn{font:700 26px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;padding:18px 24px;background:var(--stamp);color:var(--sheet);border:0;cursor:pointer}
 
+/* pipeline (part two) */
+.prow{display:grid;grid-template-columns:150px 1fr 1fr;gap:56px;padding:18px 0;border-bottom:2px solid var(--desk-line);font:400 30px/1.35 var(--mono);color:var(--desk-text)}
+.prow .sc{color:var(--sheet)}
+.prow .yr{font:400 52px/1 var(--stencil);color:var(--stamp-hi)}
+.prow.ph{font:700 22px/1.2 var(--mono);letter-spacing:.2em;text-transform:uppercase;padding:0 0 14px;border-bottom:3px solid var(--stamp-hi)}
+.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:10px}
+.case{border-top:6px solid var(--stamp);padding-top:22px}
+.case .yr{font:700 22px/1.2 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--stamp);margin:0 0 12px}
+.case .nm{font:400 44px/1.1 var(--display);margin:0 0 16px}
+.case .tx{font:400 27px/1.4 var(--mono);color:var(--carbon-soft);margin:0}
+.term.sm{font-size:32px;margin-bottom:22px}
+
 /* closing */
 .files{font:400 34px/1.45 var(--mono);color:var(--desk-text);margin:auto 0 0}
 .files b{display:block;font:400 52px/1.2 var(--display);color:var(--sheet);margin-top:8px}
@@ -313,7 +325,7 @@ main section[id]{scroll-margin-top:84px}
     <div class="wrap">
       <a class="brand" href="#home">THE STARGATE <span>FILES</span></a>
       <nav class="nav" aria-label="Sections">
-        <a href="#summary">Summary</a><a href="#personnel">Personnel</a><a href="#evidence">Evidence</a><a href="#timeline">Timeline</a><a href="#board">The board</a><a href="#sources">Sources</a>
+        <a href="#summary">Summary</a><a href="#personnel">Personnel</a><a href="#evidence">Evidence</a><a href="#timeline">Timeline</a><a href="#board">The board</a><a href="#pipeline">Theory B</a><a href="#sources">Sources</a>
       </nav>
       <div class="actions">
         <a class="btn" href="#script">Agent script</a>
@@ -371,6 +383,8 @@ main section[id]{scroll-margin-top:84px}
         <article class="person"><p class="tag">Founders · Physicists</p><h3>Russell Targ &amp; Hal Puthoff</h3><p>Laser physicists at the Stanford Research Institute who started the research in 1972 with CIA money.</p></article>
         <article class="person"><p class="tag">Guest · Spoon bender</p><h3>Uri Geller</h3><p>Yes, that one. Tested at the Stanford Research Institute in 1973.</p></article>
         <article class="person"><p class="tag">Reviewer · Statistician</p><h3>Jessica Utts</h3><p>Hired for the 1995 review. Concluded psychic functioning was “well established.” The program was cancelled anyway.</p></article>
+        <article class="person"><p class="tag">Commander · Wall enthusiast</p><h3>Maj. Gen. Albert Stubblebine</h3><p>Ran Army intelligence, psychics included, in the early ’80s. Once tried to walk through his office wall.</p></article>
+        <article class="person"><p class="tag">Recruit · Unconfirmed</p><h3>You?</h3><p>Pulled out of class for “enrichment.” Took a strange test with shapes. Results never shared.</p></article>
       </div>
     </section>
 
@@ -423,18 +437,21 @@ main section[id]{scroll-margin-top:84px}
       <p class="label">Timeline</p>
       <h2>Five names in fourteen years.</h2>
       <ol class="tl">
-        <li><span class="y">1972</span><span class="t">A DIA report warns the Soviets are researching psychic warfare. The CIA starts funding remote viewing research at the Stanford Research Institute.</span></li>
+        <li><span class="y">1958</span><span class="t">After Sputnik, the National Defense Education Act starts paying to find gifted kids.</span></li>
+        <li><span class="y">1972</span><span class="t">A DIA report warns the Soviets are researching psychic warfare. The CIA starts funding remote viewing research at the Stanford Research Institute. The Marland Report gives Congress its first definition of a “gifted and talented” child.</span></li>
         <li><span class="y">1973</span><span class="t">Ingo Swann “visits” Jupiter and describes a ring. Uri Geller is tested at SRI.</span></li>
-        <li><span class="y">1974</span><span class="t">Pat Price sketches a crane at a secret Soviet site.</span></li>
+        <li><span class="y">1974</span><span class="t">Pat Price sketches a crane at a secret Soviet site. British kids start bending spoons for a physicist.</span></li>
         <li><span class="y">1975</span><span class="t">Pat Price dies suddenly.</span></li>
         <li class="name"><span class="y">1977</span><span class="t">The Army program begins as <span class="cn">GONDOLA WISH</span>.</span></li>
-        <li class="name"><span class="y">1978</span><span class="t">Renamed <span class="cn">GRILL FLAME</span>. Around this time, a viewer reportedly locates a crashed Soviet plane in Zaire.</span></li>
-        <li><span class="y">1979</span><span class="t">McMoneagle describes the Typhoon submarine. Voyager 1 finds Jupiter’s ring.</span></li>
-        <li class="name"><span class="y">1983</span><span class="t">Renamed <span class="cn">CENTER LANE</span>. The Army writes its Gateway Process report.</span></li>
+        <li class="name"><span class="y">1978</span><span class="t">Renamed <span class="cn">GRILL FLAME</span>. Around this time, a viewer reportedly locates a crashed Soviet plane in Zaire. Congress passes the Gifted and Talented Children’s Education Act.</span></li>
+        <li><span class="y">1979</span><span class="t">McMoneagle describes the Typhoon submarine. Voyager 1 finds Jupiter’s ring. A boy in China reads with his ears. The Army drafts its “First Earth Battalion” manual.</span></li>
+        <li class="name"><span class="y">1983</span><span class="t">Renamed <span class="cn">CENTER LANE</span>. The Army writes its Gateway Process report. A general walks into a wall.</span></li>
         <li><span class="y">1984</span><span class="t">The “Mars Exploration” session.</span></li>
         <li class="name"><span class="y">1985</span><span class="t">Renamed <span class="cn">SUN STREAK</span>.</span></li>
         <li class="name"><span class="y">1991</span><span class="t">Renamed <span class="cn">STAR GATE</span>.</span></li>
+        <li><span class="y">1992</span><span class="t">The Montauk Project book comes out.</span></li>
         <li><span class="y">1995</span><span class="t">CIA-commissioned review. Program “terminated” and declassified. Jimmy Carter tells the plane story.</span></li>
+        <li><span class="y">1999</span><span class="t">“The Indigo Children” is published.</span></li>
         <li><span class="y">2003</span><span class="t">The Gateway Process report is declassified.</span></li>
         <li><span class="y">2017</span><span class="t">The CIA puts about 12 million pages of records online, Stargate files included.</span></li>
         <li class="name"><span class="y">????</span><span class="t">Renamed <span class="cn redact" tabindex="0" title="Hover to reveal">NICE TRY</span>.</span></li>
@@ -459,8 +476,52 @@ main section[id]{scroll-margin-top:84px}
       </div>
     </section>
 
+    <section class="sheet" id="pipeline">
+      <div class="sheet-head"><span>Section 5 · Theory B</span><span>Recruitment</span></div>
+      <p class="label">Code name #6</p>
+      <h2>The gifted and talented program was a psychic search. Hear me out.</h2>
+      <p>If you’re running a psychic spy program, you have a talent problem. Adults are skeptical, set in their ways, and already know what a Soviet submarine is supposed to look like. Kids aren’t.</p>
+      <p>So you’d want to test every child in the country, quietly and early, with something that looks like a normal school test. You’d pull the promising ones out of class for “enrichment.” And when most of them turned out to be just regular smart, you’d let them go and never tell them why. <span class="redact" tabindex="0" title="Hover to reveal">Sound familiar?</span></p>
+      <div class="exhibits">
+        <article class="exhibit">
+          <header><span class="letter">G</span><div><p class="when">1958–1978</p><h3>Same years, different buildings.</h3></div></header>
+          <p>1958: after Sputnik, Congress passes the National Defense Education Act, which pays to find and train gifted kids. 1972: the CIA starts funding psychics at Stanford, and the Marland Report gives Congress its first definition of a “gifted and talented” child. 1978: the Army program becomes Grill Flame, and Congress passes the Gifted and Talented Children’s Education Act.</p>
+          <div class="sayings"><p class="say"><b>They say</b>It was the Cold War. Everyone wanted scientists.</p><p class="say me"><b>I say</b>The school law has “Defense” in the name.</p></div>
+        </article>
+        <article class="exhibit">
+          <header><span class="letter">H</span><div><p class="when">1966 onward</p><h3>The weird test.</h3></div></header>
+          <p>Gifted screening used shape puzzles and the Torrance Tests of Creative Thinking: finish a drawing from a few lines, or list every use you can think of for a cardboard box. Remote viewing: get a target, sketch the first shapes you see.</p>
+          <div class="sayings"><p class="say"><b>They say</b>They were measuring creativity.</p><p class="say me"><b>I say</b>That’s remote viewing with crayons.</p></div>
+          <details><summary>Open the file</summary><p>The 1972 federal definition listed six kinds of gifted. Number six was “psychomotor ability.” It meant athletic. Probably.</p></details>
+        </article>
+        <article class="exhibit">
+          <header><span class="letter">I</span><div><p class="when">1974 · 1979</p><h3>Everyone was testing kids.</h3></div></header>
+          <p>After Uri Geller bent spoons on BBC TV, kids all over Britain said they could too, and a King’s College London physicist tested them for a book called <i>Superminds</i>. In 1979, a 12-year-old in Sichuan, China, reportedly read words held to his ear, and China launched state research into “extraordinary human body functions.”</p>
+          <div class="sayings"><p class="say"><b>They say</b>Kids say things.</p><p class="say me"><b>I say</b>And governments wrote them down.</p></div>
+        </article>
+        <article class="exhibit">
+          <span class="bonus">Legend</span>
+          <header><span class="letter">J</span><div><p class="when">1980s · told in 1992</p><h3>The Montauk boys.</h3></div></header>
+          <p>The story: boys were taken to Camp Hero, an old Air Force station at the tip of Long Island, for psychic and mind-control experiments. It comes from a 1992 book and nobody has ever proved it. But the working title for Stranger Things was “Montauk.”</p>
+          <div class="sayings"><p class="say"><b>They say</b>A paperback and a TV show.</p><p class="say me"><b>I say</b>Then why change the title?</p></div>
+        </article>
+        <article class="exhibit">
+          <span class="bonus">Bonus file</span>
+          <header><span class="letter">K</span><div><p class="when">1979 · 1983</p><h3>The general vs. the wall.</h3></div></header>
+          <p>In 1979 an Army officer wrote a manual for a “First Earth Battalion” of warrior monks. In 1983, Maj. Gen. Albert Stubblebine, who ran Army intelligence and its psychics, reportedly tried to walk through his office wall. It’s the opening scene of <i>The Men Who Stare at Goats</i>.</p>
+          <div class="sayings"><p class="say"><b>They say</b>He hit the wall.</p><p class="say me"><b>I say</b>He was early.</p></div>
+        </article>
+        <article class="exhibit">
+          <span class="bonus">Bonus file</span>
+          <header><span class="letter">L</span><div><p class="when">Late 1990s</p><h3>Indigo children.</h3></div></header>
+          <p>New Age books announced a generation of “Indigo children”: intuitive, gifted, possibly psychic kids who didn’t fit in at school and often got labeled ADHD instead.</p>
+          <div class="sayings"><p class="say"><b>They say</b>Parents wanted a nicer word.</p><p class="say me"><b>I say</b>Or the program got a new name. Again.</p></div>
+        </article>
+      </div>
+    </section>
+
     <section class="sheet" id="sources">
-      <div class="sheet-head"><span>Section 5 · Sources</span><span>Do your own research</span></div>
+      <div class="sheet-head"><span>Section 6 · Sources</span><span>Do your own research</span></div>
       <p class="label">Read the files yourself</p>
       <h2>Don’t take my word for it. Take theirs.</h2>
       <ul class="sources">
@@ -470,6 +531,12 @@ main section[id]{scroll-margin-top:84px}
         <li><a href="https://en.wikipedia.org/wiki/Stargate_Project" target="_blank" rel="noopener">Wikipedia: Stargate Project</a></li>
         <li><a href="https://en.wikipedia.org/wiki/Ingo_Swann" target="_blank" rel="noopener">Wikipedia: Ingo Swann</a></li>
         <li><a href="https://en.wikipedia.org/wiki/Joseph_McMoneagle" target="_blank" rel="noopener">Wikipedia: Joseph McMoneagle</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Gifted_education" target="_blank" rel="noopener">Wikipedia: Gifted education (Sputnik, the Marland Report, the 1978 act)</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Torrance_Tests_of_Creative_Thinking" target="_blank" rel="noopener">Wikipedia: Torrance Tests of Creative Thinking</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Zener_cards" target="_blank" rel="noopener">Wikipedia: Zener cards</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Montauk_Project" target="_blank" rel="noopener">Wikipedia: Montauk Project</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/The_Men_Who_Stare_at_Goats" target="_blank" rel="noopener">Wikipedia: The Men Who Stare at Goats</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Indigo_children" target="_blank" rel="noopener">Wikipedia: Indigo children</a></li>
       </ul>
     </section>
   </main>
@@ -485,7 +552,7 @@ main section[id]{scroll-margin-top:84px}
   <main class="wrap desk">
     <section class="folder" style="margin-top:34px">
       <span class="tab">AGENT EYES ONLY</span>
-      <p class="meta">Speaker script · about 8 minutes</p>
+      <p class="meta">Speaker script · about 15 minutes</p>
       <h1 style="font-size:clamp(40px,9vw,72px)">Your script</h1>
       <p class="lede" style="max-width:none;font-size:20px">Read the plain text out loud. Red tags tell you when to click. Outlined tags are stage directions.</p>
     </section>
@@ -527,6 +594,8 @@ const SKETCH = {
   jupiter: '<svg class="sketch" viewBox="0 0 560 470" role="img" aria-label="Sketch of Jupiter with a ring"><circle cx="280" cy="235" r="135"/><path d="M152 190 Q280 172 408 190"/><path d="M146 235 Q280 222 414 235"/><path d="M156 285 Q280 272 404 285"/><ellipse cx="335" cy="252" rx="36" ry="17"/><ellipse class="red step" data-step="1" cx="280" cy="240" rx="250" ry="58" transform="rotate(-12 280 240)"/></svg>',
   plane: '<svg class="sketch" viewBox="0 0 560 470" role="img" aria-label="Sketch of a jungle with a crosshair over a crash site"><path d="M30 400 l30 -46 30 34 30 -58 30 46 30 -34 30 52 30 -40 30 46 30 -34 30 40 30 -52 30 46 30 -30 30 36 30 -40 30 30"/><circle cx="280" cy="210" r="110"/><path d="M280 80 V340 M150 210 H410"/><path class="red step" data-step="1" d="M248 178 L312 242 M312 178 L248 242"/></svg>',
   sub: '<svg class="sketch" viewBox="0 0 560 470" role="img" aria-label="Sketch of a huge building hiding a submarine"><path d="M40 400 H520"/><path d="M60 400 V170 L280 70 L500 170 V400"/><path d="M60 170 H500"/><g class="step" data-step="1"><path class="red" d="M110 330 Q110 285 165 285 H400 Q450 285 462 310 Q450 335 400 335 H165 Q110 335 110 330 Z"/><path class="red" d="M250 285 V250 H310 V285"/></g></svg>',
+  zener: '<svg class="sketch" viewBox="0 0 560 470" role="img" aria-label="Five test cards: circle, plus, waves, square, star"><rect x="40" y="30" width="140" height="190" rx="10"/><circle cx="110" cy="125" r="45"/><rect x="210" y="30" width="140" height="190" rx="10"/><path d="M280 75 V175 M230 125 H330"/><rect x="380" y="30" width="140" height="190" rx="10"/><path d="M405 95 q15 -15 30 0 t30 0 t30 0 M405 125 q15 -15 30 0 t30 0 t30 0 M405 155 q15 -15 30 0 t30 0 t30 0"/><rect x="125" y="250" width="140" height="190" rx="10"/><rect x="150" y="300" width="90" height="90"/><rect x="295" y="250" width="140" height="190" rx="10"/><path class="red" d="M365 295 L376.8 328.8 L412.6 329.5 L384 351.2 L394.4 385.5 L365 365 L335.6 385.5 L346 351.2 L317.4 329.5 L353.2 328.8 Z"/></svg>',
+  wall: '<svg class="sketch" viewBox="0 0 560 470" role="img" aria-label="Sketch of a man walking into a brick wall"><path d="M30 400 H530"/><rect x="340" y="70" width="170" height="330"/><path d="M340 125 H510 M340 180 H510 M340 235 H510 M340 290 H510 M340 345 H510 M425 70 V125 M385 125 V180 M465 125 V180 M425 180 V235 M385 235 V290 M465 235 V290 M425 290 V345 M385 345 V400 M465 345 V400"/><circle cx="300" cy="165" r="24"/><path d="M300 189 V290 M300 220 L338 205 M300 225 L336 245 M300 290 L270 350 L280 400 M300 290 L330 350 L338 400"/><path class="red step" data-step="2" d="M330 120 L300 95 M338 150 L298 140 M336 185 L300 200"/></svg>',
   mars: '<svg class="sketch" viewBox="0 0 560 470" role="img" aria-label="Sketch of pyramids and tall figures on Mars"><circle cx="430" cy="100" r="46"/><path d="M30 380 H530"/><path d="M60 380 L170 200 L280 380 Z"/><path d="M220 380 L310 240 L400 380 Z"/><path d="M450 380 V280 M450 280 m-13 -16 a13 13 0 1 0 26 0 a13 13 0 1 0 -26 0 M450 310 l-20 32 M450 310 l20 32"/><path d="M500 380 V290 M500 290 m-12 -15 a12 12 0 1 0 24 0 a12 12 0 1 0 -24 0 M500 318 l-18 30 M500 318 l18 30"/></svg>'
 };
 
@@ -613,8 +682,66 @@ const SLIDES = [
       '<p class="st step" data-step="2" style="right:170px;top:580px">Name #6:<span class="blk"></span></p>',
     script:'[calmly, you’re fine] Anyway.|In 1995, the CIA hired an outside research group to review the program. They brought in two experts. One was a statistician named Jessica Utts, and here’s what she wrote: “Using the standards applied to any other area of science, it is concluded that psychic functioning has been well established.”|The other expert, a skeptic, disagreed. And the official conclusion? It never produced anything useful enough to act on. Cancelled. Declassified. Everybody laugh at the silly psychics.|[CLICK] But if it didn’t work, why did it take twenty-three years and twenty million dollars to notice? And remember the names? Every time this program got noticed, it got a new name.|[CLICK] So I’m not saying Stargate ended in 1995. I’m saying it got name number six. [CLICK → next slide]' },
 
+  { title:'Part two: Code name #6', tone:'s-desk', meter:[50,'Relapsing'],
+    html:'<p class="kick">Part two · The sixth code name</p>'+
+      '<h1 class="h1" style="font-size:110px;max-width:1200px">Code name #6: Gifted and Talented.</h1>'+
+      '<p class="lede" style="color:var(--desk-text)">Thursday afternoons. Room 114. “Enrichment.”</p>'+
+      '<p class="p step" data-step="1" style="margin-top:44px;color:var(--sheet)">Show of hands: who here was in gifted and talented?</p>'+
+      '<p class="st slam" style="right:150px;top:210px">Reopened</p>',
+    script:'Remember the code names? Gondola Wish. Grill Flame. Center Lane. Sun Streak. Star Gate. Five names, and I told you it got a sixth. Here’s my theory, and I need you to stay with me.|I don’t think it moved to a new building. I think it was hiding in one the whole time. A building every single one of you walked into, every day, starting when you were five.|[beat] Elementary school. Code name number six: Gifted and Talented.|[CLICK] Show of hands. Who here was in gifted and talented? [wait] Keep them up. Look around the room. Remember these faces. [beat] Okay, you can put them down. Some of you might want to sit near the door for this part. [CLICK → next slide]' },
+
+  { title:'Same years', tone:'s-desk', meter:[65,'Checking dates'],
+    html:'<p class="kick">Follow the dates</p><h2 class="h2">Same years. Different buildings.</h2>'+
+      '<div class="prow ph"><span></span><span>The spies</span><span>The schools</span></div>'+
+      '<div class="prow step" data-step="1"><span class="yr">1958</span><span>Sputnik just launched. Everyone panics about Soviet brains.</span><span class="sc">The National Defense Education Act pays to find gifted kids.</span></div>'+
+      '<div class="prow step" data-step="2"><span class="yr">1972</span><span>The CIA starts paying psychics at Stanford.</span><span class="sc">First federal definition of a “gifted and talented” child.</span></div>'+
+      '<div class="prow step" data-step="3"><span class="yr">1978</span><span>The Army program becomes Grill Flame.</span><span class="sc">Congress passes the Gifted and Talented Children’s Education Act.</span></div>'+
+      '<div class="vd step" data-step="4"><div class="v"><b>They say</b><span>It was the Cold War. Everyone wanted scientists.</span></div><div class="v me"><b>I say</b><span>The school law has “Defense” in the name.</span></div></div>',
+    script:'Here’s what I found. Watch the dates.|[CLICK] 1958. The Soviets have just launched Sputnik, and America panics that Soviet kids are smarter than our kids. So Congress passes a law to find and train gifted children. It’s called the National Defense Education Act. Defense. For school.|[CLICK] 1972. The same year the CIA starts paying psychics at Stanford, the U.S. Commissioner of Education hands Congress the Marland Report. It’s the first federal definition of a “gifted and talented” child. It says three to five percent of kids are gifted, and schools are missing most of them. Missing.|[CLICK] 1978. The Army program gets renamed Grill Flame. That same year, Congress passes the Gifted and Talented Children’s Education Act.|[CLICK] Skeptics say it was the Cold War and everyone wanted more scientists. Sure. Then why does the school law have “Defense” in the name? [CLICK → next slide]' },
+
+  { title:'Exhibit G: The weird test', tone:'s-paper', meter:[80,'Found my 3rd-grade folder'],
+    html:'<div class="ex"><div class="ex-l">'+
+      '<p class="kick">Exhibit G · 1966 onward</p><h2 class="h2">Remember the weird test?</h2>'+
+      '<p class="p">Gifted screening used shape puzzles and the Torrance Tests of Creative Thinking: finish a drawing from a few lines, or list every use for a cardboard box.</p>'+
+      '<p class="p step" data-step="2" style="margin-top:24px;color:var(--carbon)">The 1972 definition listed six kinds of gifted. Number six: <b style="color:var(--stamp)">“psychomotor ability.”</b></p>'+
+      '<div class="vd step" data-step="3"><div class="v"><b>They say</b><span>They were measuring creativity.</span></div><div class="v me"><b>I say</b><span>That’s remote viewing with crayons.</span></div></div>'+
+      '</div><div class="ex-r">'+SKETCH.zener+'<p class="cap">Gifted screening sheet · artist’s recreation</p>'+
+      '<p class="st st-ex step" data-step="1" style="left:-30px;top:150px">Actually:<br>ESP test cards</p></div></div>',
+    script:'Exhibit G. Think back. Third grade. They pull you out of class and give you a test that isn’t like any other test. Shapes. Patterns. Half-finished drawings.|A real one was called the Torrance Tests of Creative Thinking. You’d get a few lines on a page and finish the picture. Or list every possible use for a cardboard box.|Now look at these symbols. Circle. Plus sign. Waves. Square. Star. Some of you are nodding. [CLICK] Those aren’t from a gifted test. Those are Zener cards. They were made in the 1930s at Duke University to test people for ESP. If they look familiar to you, I have follow-up questions.|[CLICK] And my favorite part. That 1972 federal definition listed six kinds of gifted kid. Smart. Good at a subject. Creative. Leader. Artistic. And number six: “psychomotor ability.” [beat] Psycho. Motor.|[CLICK] Skeptics say they were measuring creativity. I say “finish this drawing from a few lines” is remote viewing with crayons. [CLICK → next slide]' },
+
+  { title:'Everyone was testing kids', tone:'s-paper', meter:[85,'Googling Montauk'],
+    html:'<p class="kick">Meanwhile, around the world</p><h2 class="h2">Everyone was testing kids.</h2>'+
+      '<div class="cases">'+
+        '<div class="case rise" style="--i:0"><p class="yr">1974 · Britain</p><p class="nm">The spoon kids</p><p class="tx">After Uri Geller bent spoons on BBC TV, kids across Britain said they could too. A London physicist tested them and wrote a book: <i>Superminds</i>.</p></div>'+
+        '<div class="case rise" style="--i:1"><p class="yr">1979 · China</p><p class="nm">The boy who read with his ears</p><p class="tx">A 12-year-old in Sichuan reportedly read words held to his ear. China launched state research into “extraordinary human body functions.”</p></div>'+
+        '<div class="case rise" style="--i:2"><p class="yr">1980s · Long Island</p><p class="nm">The Montauk boys</p><p class="tx">Legend says boys were taken to an old Air Force base for psychic experiments. Stranger Things’ working title: “Montauk.”</p></div>'+
+      '</div>'+
+      '<p class="remember step" data-step="1">Ours just called it “enrichment.”</p>',
+    script:'And we weren’t the only ones looking.|1974, Britain. Uri Geller, our spoon bender, goes on BBC TV, and suddenly kids all over the country say they can bend spoons too. A real physicist at King’s College London tests them and writes a whole book about it called Superminds.|1979, China. A newspaper reports that a twelve-year-old boy in Sichuan can read words by holding the paper up to his ear. China launches actual state research into what they called “extraordinary human body functions.”|And the 1980s, Long Island. This one is a legend, I’ll admit it. The story is that boys were taken to an old Air Force base at Montauk for psychic experiments. Sound like a TV show? Because the working title for Stranger Things was… “Montauk.”|[CLICK] Everyone was testing kids. Britain did it on TV. China did it on purpose. Ours just called it enrichment. [CLICK → next slide]' },
+
+  { title:'Lightning round', tone:'s-crt', meter:[95,'Walking toward a wall'],
+    html:'<div class="ex"><div class="ex-l">'+
+      '<p class="kick">Meanwhile, the grown-ups</p><h2 class="h2" style="color:var(--amber)">Lightning round.</h2>'+
+      '<p class="term sm step" data-step="1">&gt; 1979: AN ARMY OFFICER WRITES A MANUAL FOR “WARRIOR MONKS” WHO CAN WALK THROUGH WALLS.</p>'+
+      '<p class="term sm step" data-step="2">&gt; 1983: THE GENERAL IN CHARGE OF ARMY INTELLIGENCE (AND ITS PSYCHICS) TRIES IT. ON HIS OFFICE WALL.</p>'+
+      '<p class="term sm step" data-step="3">&gt; LATE 1990s: NEW AGE BOOKS ANNOUNCE “INDIGO CHILDREN.” GIFTED, PSYCHIC KIDS. OFTEN LABELED ADHD INSTEAD.</p>'+
+      '<p class="term-note">See: <i>The Men Who Stare at Goats</i> (Jon Ronson, 2004).</p>'+
+      '</div><div class="ex-r">'+SKETCH.wall+'<p class="cap">Office of the commanding general · recreation</p>'+
+      '<p class="st st-ex step" data-step="2" style="left:-10px;top:120px">The wall<br>won</p></div></div>',
+    script:'Quick lightning round, because the adults were not doing better.|[CLICK] 1979. An Army officer named Jim Channon writes a field manual for a “First Earth Battalion.” Warrior monks. Soldiers who could calm enemies with their minds and, someday, walk through walls.|[CLICK] 1983. Major General Albert Stubblebine, the man in charge of Army intelligence, including the psychics, decides it’s time. He gets up from his desk, and walks straight into his office wall. [beat] The wall won. This is the opening scene of the book The Men Who Stare at Goats. It’s real.|[CLICK] And then, the late 1990s. New Age books announce a new generation: “Indigo children.” Gifted, intuitive, maybe psychic kids, who don’t fit in at school and keep getting labeled ADHD instead. [beat] Or, the program got a new name. Again. [CLICK → next slide]' },
+
+  { title:'Gifted kid burnout', tone:'s-alarm', meter:[100,'Gifted. Talented. Unhinged.'],
+    html:'<p class="kick">The theory</p><h2 class="h2">You didn’t burn out.</h2>'+
+      '<div class="cols">'+
+        '<div><p class="col-l">What they told you</p><p class="col-q">“You have so much potential.”</p></div>'+
+        '<div><p class="col-l">What I think happened</p><p class="col-t">Screened in 3rd grade. No signal. Quietly dropped from the program.</p></div>'+
+      '</div>'+
+      '<p class="ask step" data-step="1">You washed out. Peaking in 4th grade isn’t burnout. It’s a classified result.</p>'+
+      '<p class="st step" data-step="2" style="right:170px;top:600px">Released<br>No signal</p>',
+    script:'Okay. Raise your hand if a teacher ever told you that you had “so much potential.” [wait] Yeah.|And then what happened? Fourth grade, you’re reading at a college level. Tenth grade, you can’t answer an email. The internet calls it “gifted kid burnout.”|I don’t think you burned out.|[CLICK] I think you washed out. They tested you. They gave you the shapes and the half-finished drawings. And you couldn’t see what was in the envelope. So they let you keep the label, and quietly stopped pulling you out of class.|[CLICK] Released. No signal. [beat] It’s not a character flaw. It’s a classified result.|But. Some of you were never properly re-tested. And I happen to have an envelope. [CLICK → next slide]' },
+
   { title:'Field test', tone:'s-paper', meter:[90,'Third eye: opening'],
-    html:'<p class="kick">Field test</p><h2 class="h2">Who in this room is a remote viewer?</h2>'+
+    html:'<p class="kick">Field test · Gifted re-evaluation</p><h2 class="h2">Let’s see who they missed.</h2>'+
       '<div class="ft"><ol>'+
         '<li>Grab a pen and paper.</li>'+
         '<li>Look at the target number. Breathe. Sip.</li>'+
@@ -629,7 +756,7 @@ const SLIDES = [
         '<svg class="rv-sk" viewBox="0 0 400 150" aria-hidden="true"><path d="M10 140 H390"/><path d="M60 140 L160 30 L260 140 Z"/><path d="M220 140 L290 70 L360 140"/><circle cx="340" cy="35" r="18"/></svg>'+
         '<p class="rv-note">Pyramids. Just like Mars.</p></div>'+
       '</div></div>',
-    script:'So now, we test you. [hold up the envelope] Inside this envelope is a photo. I picked it. Nobody here has seen it. Its target number is on the screen.|Everybody grab a pen and something to write on. Here’s how they actually did it.|Look at the number. Take a breath. Take a sip. Don’t try to guess what it is. That’s your brain lying to you. Just sketch the first shapes you get. Lines, curves, angles. Then write down words: colors, textures, temperature, sounds.|You have ninety seconds. [press T to start the timer]|[when it hits zero] Pens down. [open the envelope and hold up the photo] [CLICK] The Great Pyramid of Giza. [beat] Pyramids. Just like Mars. I did not plan that. [beat] Or did I.|Let’s see those sketches. Triangles, points, sand, heat, anything yellow or stony all count. Closest one wins [your prize]. And if anyone nailed it… we need to talk. Privately. [CLICK → next slide]' },
+    script:'So now, we re-test you. Consider this your official gifted and talented re-evaluation. [hold up the envelope] Inside this envelope is a photo. I picked it. Nobody here has seen it. Its target number is on the screen.|Everybody grab a pen and something to write on. Here’s how they actually did it.|Look at the number. Take a breath. Take a sip. Don’t try to guess what it is. That’s your brain lying to you. Just sketch the first shapes you get. Lines, curves, angles. Then write down words: colors, textures, temperature, sounds.|You have ninety seconds. [press T to start the timer]|[when it hits zero] Pens down. [open the envelope and hold up the photo] [CLICK] The Great Pyramid of Giza. [beat] Pyramids. Just like Mars. I did not plan that. [beat] Or did I.|Let’s see those sketches. Triangles, points, sand, heat, anything yellow or stony all count. Closest one wins [your prize]. And if anyone nailed it… we need to talk. Privately. I think they missed you in third grade. [CLICK → next slide]' },
 
   { title:'Case still open', tone:'s-desk', meter:[100,'Too late. You believe.'],
     html:'<p class="kick">End of briefing</p>'+
@@ -637,7 +764,7 @@ const SLIDES = [
       '<p class="lede" style="color:var(--desk-text)">Trust no one. Refill your glass.</p>'+
       '<p class="files">Read the files yourself:<b>cia.gov/readingroom → search “Stargate”</b></p>'+
       '<p class="st slam" style="right:170px;top:560px">Case still open</p>',
-    script:'So. To recap.|The government paid psychics for twenty-three years. A psychic called Jupiter’s ring six years early. A president said, on the record, that a psychic found a missing plane. Another psychic found a submarine nobody knew existed. The CIA has a document about tall people on a dying Mars. And then they “cancelled” it.|I’m not telling you what to believe. I’m just telling you the files are public, and they’re still sitting there. Go read them. Then come find me.|Thank you. Trust no one. And refill your glass. [take a bow, or a sip]' }
+    script:'So. To recap.|The government paid psychics for twenty-three years. A psychic called Jupiter’s ring six years early. A president said, on the record, that a psychic found a missing plane. Another psychic found a submarine nobody knew existed. The CIA has a document about tall people on a dying Mars. And then they “cancelled” it.|Meanwhile, in the exact same years, Congress built a nationwide system to test every kid in America and pull out the special ones. A general walked into a wall. And a lot of you in this room were told you had so much potential, and then never heard another word about it.|I’m not telling you what to believe. I’m just telling you the files are public, and they’re still sitting there. Go read them. Then come find me.|Thank you. Trust no one. And refill your glass. [take a bow, or a sip]' }
 ];
 
 const N = SLIDES.length;
